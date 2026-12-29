@@ -21,9 +21,9 @@ function App(): React.ReactElement {
   }, [connect]);
 
   return (
-    <div style={{ display: "flex", height: "100vh", fontFamily: "system-ui, sans-serif" }}>
+    <div className="replayer-layout" style={{ display: "flex", height: "100vh", fontFamily: "system-ui, sans-serif" }}>
       {/* Left panel — Session list */}
-      <div style={{ width: "300px", borderRight: "1px solid #333", overflow: "auto" }}>
+      <div className="replayer-sessions" style={{ borderRight: "1px solid #333", overflow: "auto" }}>
         <SessionList />
       </div>
 

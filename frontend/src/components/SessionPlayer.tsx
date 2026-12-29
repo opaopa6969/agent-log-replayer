@@ -12,6 +12,7 @@ import React, { useState, useEffect, useCallback, useRef } from "react";
 import { TerminalView } from "./TerminalView.js";
 import { TimelineView } from "./TimelineView.js";
 import { SecurityPanel } from "./SecurityPanel.js";
+import { ReviewExport } from "./ReviewExport.js";
 import { useSessionStore } from "../store/sessionStore.js";
 
 export type PlaybackMode = "uniform" | "realtime" | "compressed";
@@ -70,6 +71,7 @@ export function SessionPlayer({
   // Keyboard shortcuts
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      if (document.querySelector(".review-export dialog[open]")) return;
       switch (e.key) {
         case " ":
           e.preventDefault();
@@ -122,6 +124,7 @@ export function SessionPlayer({
           padding: "0.5rem 1rem",
           borderBottom: "1px solid #333",
           display: "flex",
+          flexWrap: "wrap",
           alignItems: "center",
           gap: "1rem",
           fontSize: "13px",
@@ -225,6 +228,7 @@ export function SessionPlayer({
       </div>
 
       {/* Main content area */}
+      <ReviewExport key={sessionId} sessionId={sessionId} />
       <div style={{ flex: 1, display: "flex", overflow: "hidden" }}>
         {/* Terminal / message view */}
         <div style={{ flex: 1, overflow: "auto" }}>
