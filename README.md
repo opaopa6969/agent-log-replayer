@@ -70,6 +70,10 @@ npm run dev:frontend
 
 ---
 
+## Volta Cluster で会話を振り返る
+
+手元のセッションから必要な発言・行だけを選び、プレビューして JSONL に保存できます。[書き出し手順と取り扱い上の注意](README-ja.md#個人の会話を-volta-cluster-で確認する)を参照してください。Replayer の API をチームに公開する必要はありません。
+
 ## Architecture Overview
 
 Three layers:

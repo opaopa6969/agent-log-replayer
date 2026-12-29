@@ -1,0 +1,29 @@
+.replayer-sessions { width: 300px; }
+@media (max-width: 720px) {
+  .replayer-layout { flex-direction: column; }
+  .replayer-sessions { width: auto; max-height: 30dvh; }
+}
+.review-export { padding: .5rem 1rem; }
+.review-export dialog {
+  box-sizing: border-box; width: min(46rem, 96vw); max-height: 88dvh; border: 1px solid #758499;
+  border-radius: 1rem; padding: 0 1rem; color: #162435; background: #fbfcff; font-size: 15px;
+  line-height: 1.6; overflow-wrap: anywhere; overscroll-behavior: contain;
+}
+.review-export dialog::backdrop { background: #12253d99; }
+.review-export dialog :is(header,footer,nav) {
+  display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: .7rem 0;
+}
+.review-export dialog header, .review-export dialog footer { position: sticky; z-index: 1; background: #fbfcff; }
+.review-export dialog header { top: 0; border-bottom: 1px solid #c4cddb; }
+.review-export dialog footer { bottom: 0; border-top: 1px solid #c4cddb; }
+.review-export h2 { margin: 0; font-size: 1.1rem; }
+.review-export button { min-height: 44px; border: 1px solid #62768b; border-radius: .5rem; padding: .5rem .8rem; cursor: pointer; }
+.review-export fieldset button { margin: 0 .35rem .35rem 0; }
+.review-export button:disabled { opacity: .55; cursor: default; }
+.review-export footer button.primary { background: #185781; color: white; }
+.review-export fieldset, .review-export section { margin: 1rem 0; border: 1px solid #c4cddb; border-radius: .6rem; padding: .7rem; min-width: 0; }
+.review-export legend { color: #185781; font-weight: bold; }
+.review-export label { display: flex; align-items: flex-start; gap: .5rem; padding: .65rem .35rem; cursor: pointer; }
+.review-export label:has(:checked) { background: #e5f4ff; }
+.review-export label span, .review-export pre { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; font: inherit; }
+.review-export input { flex: none; width: 1.1rem; height: 1.1rem; }
